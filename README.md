@@ -66,3 +66,20 @@ DuckStation has its own cover downloader, upgrade to version **0.1-5227** or hig
 ## Credits
 * psxdatacenter.com
 * duckstation.org
+
+## Ficha del proyecto
+
+Colección de carátulas de la primera PlayStation para catálogos y lanzadores.
+
+### Contenido
+
+- [covers](./covers).
+
+### Uso
+
+Las imágenes se consultan en [covers](./covers). Usa sus rutas para integrarlas con un catálogo o lanzador compatible.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/miguelclaros23/psx-covers)
+- [Proyecto del que deriva](https://github.com/xlenore/psx-covers)
